@@ -1,122 +1,41 @@
-# Casino Hack Game
+# Puzzless — jogo de memória visual
 
-## Description
+Experimento educativo de Sidiney Rodrigues para observar, memorizar e reproduzir posições em uma grade. A versão principal funciona no navegador.
 
-Casino Hack Game is a game inspired by the hacking minigame from the GTA V casino heist. The goal is to memorize a pattern of stars flashing on the screen and then reproduce it correctly. After three successful rounds, the player wins and receives an image of a pineapple as a reward.
+**[Abrir o jogo](https://sidineyr.github.io/puzzless/)**
 
-## Game Rules
+## Como funciona esta versão
 
-1. A pattern of 6 stars is displayed, flashing for 2 seconds.
-2. The player must memorize and then correctly select the stars.
-3. The pattern must contain exactly one star per row and column.
-4. The player has 2 minutes to complete each pattern.
-5. If correct, they advance to the next level with a new pattern.
-6. After three correct patterns, the game is successfully completed and the doors open.
+1. O jogo apresenta seis posições em uma grade 6 × 6, uma por linha e coluna.
+2. Os círculos piscam três vezes, em alternâncias de 500 ms, durante cerca de três segundos.
+3. Quando o padrão desaparece, selecione as seis posições. É possível desmarcar uma posição antes de completar a seleção.
+4. A seleção é conferida automaticamente ao marcar a sexta posição. Cada rodada permite 30 segundos.
+5. Dois acertos consecutivos mostram a mensagem final e a ilustração de prêmio. Um erro ou tempo esgotado reinicia a sequência.
 
-## How to Play
+Estas regras descrevem index.html e script.js. A documentação antiga citava CasinoHackGame.py, três rodadas e dois minutos; esse arquivo não está presente e essas instruções foram substituídas.
 
-1. Run the script `CasinoHackGame.py`.
-2. Memorize the pattern that flashes on the screen.
-3. Click on the corresponding stars.
-4. Use the buttons:
-   - **Check**: Verifies if the pattern is correct.
-   - **Try Again**: Displays the pattern again for memory.
-5. Complete 3 patterns correctly to win!
+## Uso pedagógico e limites
 
-## Requirements
+Antes de jogar, combine uma estratégia: memorizar por linhas, por colunas ou por relações entre posições. Depois, relate o que ajudou e o que dificultou lembrar o padrão. Essa reflexão é uma proposta de atividade, não uma alegação de melhora cognitiva comprovada.
 
-- Python 3.x
-- Libraries:
-  - `tkinter`
-  - `Pillow`
+O protótipo inicia automaticamente e tem limite de tempo. A grade atual depende de seleção visual por ponteiro; ainda precisa de alternativa sem cronômetro e de revisão de acesso por teclado e leitor de tela. Não é apresentado como recurso universalmente acessível.
 
-## Installation
+## Executar localmente
 
-1. Clone this repository:
-   ```sh
-   git clone https://github.com/sidineyr/puzzless.git
-   ```
-2. Install dependencies:
-   ```sh
-   pip install pillow
-   ```
-3. Run the game:
-   ```sh
-   python CasinoHackGame.py
-   ```
+Abra index.html no navegador, ou use:
 
-## Known Issues
+    python3 -m http.server 8080
 
-- Make sure the file `pineapple.png` is in the same directory as the script to display the reward correctly.
+Depois abra http://localhost:8080. A versão web não requer Pillow ou Tkinter. Os scripts Python da pasta são exercícios separados.
 
-## Contribution
+## Licença e créditos
 
-Pull requests are welcome! If you find bugs or have suggestions, open an issue.
+A raiz consultada não contém o arquivo LICENSE anteriormente citado. Portanto, esta documentação não declara uma licença MIT geral. Antes de redistribuir, confirme com o mantenedor as condições do código e da imagem pineapple.png. A disponibilidade pública, por si só, não é apresentada aqui como permissão de reutilização.
 
-## License
+## English
 
-This project is under the MIT license. See `LICENSE` for more details.
+An experimental browser-based visual memory game: a 6 × 6 grid, six positions, 30 seconds per round and two consecutive correct rounds. Open index.html; the previously documented CasinoHackGame.py is absent. The current grid requires pointer-based visual interaction and further accessibility work. No cognitive benefit has been established. General reuse terms and image rights need confirmation.
 
-## Special Message
+## Español
 
-To Lester and the Rockstar dev team: Don’t worry, this hack won’t get us through the casino vault… or will it? 😉 Keep making great games, and we’ll keep “testing” them in our own creative ways!
-
-
-
-## Descrição
-
-Casino Hack Game é um jogo inspirado no minigame de hack das portas do golpe do cassino no GTA V. O objetivo é memorizar um padrão de estrelas que piscam na tela e depois reproduzi-lo corretamente. Após três rodadas bem-sucedidas, o jogador vence e recebe uma imagem de um abacaxi como recompensa.
-
-## Regras do Jogo
-
-1. Um padrão de 6 estrelas é exibido piscando por 2 segundos.
-2. O jogador deve memorizar e depois selecionar as estrelas corretamente.
-3. O padrão deve conter exatamente uma estrela por linha e coluna.
-4. O jogador tem 2 minutos para concluir cada padrão.
-5. Se acertar, avança para a próxima fase com um novo padrão.
-6. Após três padrões corretos, o jogo é concluído com sucesso e Abre as portas.
-
-## Como Jogar
-
-1. Execute o script `CasinoHackGame.py`.
-2. Memorize o padrão que pisca na tela.
-3. Clique nas estrelas correspondentes.
-4. Utilize os botões:
-   - **Conferir**: Verifica se o padrão está correto.
-   - **Tentar Novamente**: Exibe novamente o padrão para memória.
-5. Complete 3 padrões corretamente para vencer!
-
-## Requisitos
-
-- Python 3.x
-- Bibliotecas:
-  - `tkinter`
-  - `Pillow`
-
-## Instalação
-
-1. Clone este repositório:
-   ```sh
-   git clone https://github.com/sidineyr/puzzles.git
-   ```
-2. Instale as dependências:
-   ```sh
-   pip install pillow
-   ```
-3. Execute o jogo:
-   ```sh
-   python CasinoHackGame.py
-   ```
-
-## Problemas Conhecidos
-
-- Certifique-se de que o arquivo `pineapple.png` está no mesmo diretório do script para exibir corretamente a recompensa.
-
-## Contribuição
-
-Pull requests são bem-vindos! Caso encontre bugs ou tenha sugestões, abra uma issue.
-
-## Licença
-
-Este projeto está sob a licença MIT. Consulte `LICENSE` para mais detalhes.
-
+Juego experimental de memoria visual en el navegador: cuadrícula 6 × 6, seis posiciones, 30 segundos por ronda y dos aciertos consecutivos. Abra index.html; el archivo CasinoHackGame.py antes mencionado no está disponible. La cuadrícula actual depende de interacción visual con puntero y requiere mejoras de accesibilidad. No se ha demostrado un beneficio cognitivo. Deben confirmarse las condiciones de reutilización y los derechos de la imagen.
